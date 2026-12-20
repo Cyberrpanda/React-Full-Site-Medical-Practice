@@ -8,7 +8,7 @@ import {
 } from "react-router-dom";
 import App from "./App.jsx";
 import Home from "./home.jsx";
-import Appoint from "./Appointment.jsx";
+import Appoint from "./appointment.jsx";
 import Services from "./Services.jsx";
 import Speciality from "./Specialityareas.jsx";
 import Status from "./Status.jsx";
