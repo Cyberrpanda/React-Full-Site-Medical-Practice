@@ -4,6 +4,9 @@ import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
   plugins: [react(), tailwindcss()],
+  build: {
+    cssMinify: false,
+  },
   resolve: {
     dedupe: ["react", "react-dom", "react-router-dom"],
   },
